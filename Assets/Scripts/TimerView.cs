@@ -1,6 +1,8 @@
 using TMPro;
 using UnityEngine;
 
+[RequireComponent(typeof(Timer))]
+[RequireComponent(typeof(TMP_Text))]
 public class TimerView : MonoBehaviour
 {
     private Timer _timer;
